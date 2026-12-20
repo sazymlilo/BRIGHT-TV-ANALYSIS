@@ -25,3 +25,6 @@ GitHub
 
 Outcome
 Provided actionable recommendations to help Bright TV increase engagement, improve retention, and support subscriber growth.
+
+INSIGHTS AND RECOMMENDATIONS ARE ON PROJECT PRESENTATION-POWEPOINT
+
